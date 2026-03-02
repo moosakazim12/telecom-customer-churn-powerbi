@@ -1,9 +1,10 @@
 📊 Telecom Customer Churn Analysis (Power BI)
+
 📌 Project Overview
 
 This project analyzes customer churn patterns in a telecommunications company using **Power BI**. The goal is to identify factors contributing to churn and provide actionable business insights to reduce customer loss.
 
- 🎯 Business Problem
+ 🎯 Business Problem:
 Customer churn directly impacts revenue. By understanding churn behavior, companies can:  
 - Identify high-risk customers  
 - Understand churn drivers  
@@ -11,7 +12,7 @@ Customer churn directly impacts revenue. By understanding churn behavior, compan
 - Increase long-term revenue 
 
 
-🛠 Tools & Technologies Used
+🛠 Tools & Technologies Used:
 
 Power BI
 
@@ -22,7 +23,7 @@ CSV Dataset
 Data Cleaning & Transformation
 
 
-📂 Dataset Description
+📂 Dataset Description:
 
 | Column / Measure                  | Type    | Description                                     |
 | --------------------------------- | ------- | ----------------------------------------------- |
@@ -66,7 +67,7 @@ Data Cleaning & Transformation
 
 
 
-📈 Key KPIs Built
+📈 Key KPIs Built:
 
 Age (bins) – a derived column for grouping ages.
 
@@ -86,7 +87,7 @@ Number of Unique Customers – measure.
 
 
 
-📊 Dashboard Features
+📊 Dashboard Features:
 
 Churn Rate
 
@@ -111,7 +112,8 @@ Avg Customer Service Calls
 Avg Customer Service Calls by State and Churn Label
 
 
-🔍 Key Insights
+🔍 Key Insights:
+
 Competitor Influence: The #1 reason for churn is "Competitor Offer." This suggests the market is highly price-sensitive and rivals are successfully poaching customers.
 
 The "Unlimited" Trap: Customers on the Unlimited Data Plan who use less than 5GB of data per month have a significantly higher churn rate (over 34%). 
@@ -121,7 +123,7 @@ Senior Risk: Senior citizens have a churn rate of 38.5%, nearly 15% higher than 
 Contract Maturity: Customers on Month-to-Month contracts are 5x more likely to churn than those on Two-Year contracts.
 
 
-💡 Business Recommendations
+💡 Business Recommendations:
 
 Plan Optimization: Reach out to "Unlimited" plan users with low consumption and offer them a cheaper, tiered data plan. This "down-sell" prevents them from leaving entirely for a competitor.
 
